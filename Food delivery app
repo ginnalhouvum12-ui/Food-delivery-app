@@ -1,0 +1,10 @@
+index.html
+styles.css
+customer.js
+
+admin.html
+admin.js
+
+server.js
+database.json
+vercel.json
